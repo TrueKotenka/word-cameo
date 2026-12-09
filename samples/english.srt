@@ -1,0 +1,16 @@
+1
+00:00:01,000 --> 00:00:03,500
+Put the pan on the stove.
+
+2
+00:00:04,000 --> 00:00:06,000
+The pancake is ready.
+
+3
+00:00:07,000 --> 00:00:10,000
+Pan the camera slowly.
+Keep the window in view.
+
+4
+00:00:11,000 --> 00:00:13,500
+We have two pans in the kitchen.
